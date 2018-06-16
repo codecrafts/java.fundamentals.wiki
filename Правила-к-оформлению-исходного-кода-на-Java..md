@@ -1,9 +1,9 @@
 Данный документ распространяется на весь исходный код, написанный в рамках обучения школы программирования codecrafts.
 Он призван привить стиль кода, который позволит улучшить читаемость, поддерживаемость и качество кода.
 
-Данные правила основаны на двух главных индустриальных стандартах:
-https://google.github.io/styleguide/javaguide.html
-http://www.oracle.com/technetwork/java/codeconvtoc-136057.html (бывший Sun'овский)
+Данные правила базируются на двух признанных индустриальных стандартов:
+* От Google: https://google.github.io/styleguide/javaguide.html
+* От Oracle/Sun: http://www.oracle.com/technetwork/java/codeconvtoc-136057.html
 
 ## Правила форматирования кода
 
@@ -13,8 +13,8 @@ http://www.oracle.com/technetwork/java/codeconvtoc-136057.html (бывший Sun
 * Одно выражение на одной строчке.
 
  Неправильно:
-` int a, b;`
-` a = 10; b = 20;`
+` int a, b;
+  a = 10; b = 20;`
 
  Правильно:
 ` int a = 10;`
